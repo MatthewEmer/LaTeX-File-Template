@@ -6,3 +6,12 @@
 *.gx
 *.toc
 *.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.bbl-SAVE-ERROR
+*.bcf-SAVE-ERROR
+*.lot
+*.lof
+_minted

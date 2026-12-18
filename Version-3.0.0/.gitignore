@@ -1,0 +1,17 @@
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.gx
+*.toc
+*.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.bbl-SAVE-ERROR
+*.bcf-SAVE-ERROR
+*.lot
+*.lof
+**/_minted
