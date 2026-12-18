@@ -4,45 +4,48 @@
 
 \documentclass[11pt]{report}
 
-\input{./Template-Setup/formatting.tex}
+\input{Template-Setup/formatting.tex}
 
-\input{./Template-Setup/variables.tex}
-\graphicspath{{./Figures}}
-
-%%%
-
-
-
-%%%  Default Document Introduction: Editing instructions given in the listed sections of the template's documentation.
-
-\input{./Template-Setup/Colour-Schemes/durham.tex} % 1.2.2 The Template-Setup Folder and 2.1.4 The Colour Scheme. --- NOT IMPLEMENTED YET
-\addbibresource{./Template-Setup/references.bib} % 1.2.4 Additional Files and Chapter 4: The Bibliography. --- NOT IMPLEMENTED YET
-
-\begin{document} % Do not edit.
-
-\input{./Template-Setup/title-page.tex} % 2.1.1 The Title Page. --- NOT IMPLEMENTED YET
-\input{./Chapters/0-prelude.tex} % 2.2.1 The Prelude. --- NOT IMPLEMENTED YET
-{\hypersetup{hidelinks}\tableofcontents}\thispagestyle{empty} % 2.1.2 Table of Contents. --- NOT IMPLEMENTED YET
-
-\pagestyle{plain}\setcounter{page}{0} % Do not edit.
+\input{Template-Setup/variables.tex}
+\graphicspath{{Figures}}
 
 %%%
 
 
 
-%%% Chapters: Adding more chapters is explained in 2.1.3 Adding Chapters of the template documentation.
+%%% Default Document Introduction. Do not edit anything except the colour scheme and bibliography resource file.
 
-\input{./Chapters/1-chapter-one.tex}
-\input{./Chapters/2-chapter-two.tex}
+\input{Template-Setup/Colour-Schemes/durham.tex} % Change the file to change the colour scheme.
+\addbibresource{Template-Setup/references.bib} % Comment out if you have no references - removes the warning.
+
+\begin{document}
+
+\input{Template-Setup/title-page.tex}
+\input{Chapters/0-prelude.tex} 
+{\hypersetup{hidelinks}\tableofcontents}\thispagestyle{empty} 
+
+\pagestyle{plain}\setcounter{page}{0}
 
 %%%
 
 
 
-%%% Appendix & Document End: Editing instructions given in the listed sections of the template's documentation.
+%%% Add a link to each chapter file here.
 
-\input{./Chapters/appendix.tex} % 2.2.2 The Appendix --- NOT IMPLEMENTED YET
-\label{mainDocumentEnd}\pagestyle{empty} % 2.2.2 The Appendix --- NOT IMPLEMENTED YET
+\input{Chapters/1-chapter-one.tex}
+\input{Chapters/2-chapter-two.tex}
+
+%%%
+
+
+
+%%% Add a link to each appendix file here.
+
+\input{Template-Setup/appendix.tex}
+
+\input{Appendices/A-appendix-name.tex}
+
+\label{mainDocumentEnd}
 
 \end{document} % Do not edit.
 

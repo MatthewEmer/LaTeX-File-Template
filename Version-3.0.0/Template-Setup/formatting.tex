@@ -109,10 +109,10 @@
 
 %%% Text Formatting
 
-\newcommand{\separate}[1]{\vspace{#1 px}\noindent} % #1 Vertical separation in pixels.
+\newcommand{\Separate}[1]{\vspace{#1 px}\noindent} % #1 Vertical separation in pixels.
 
-\newcommand{\colouredtext}[2]{\color{#1}#2\color{black}} % #1 Text colour, #2 Text to be coloured. 
-\newcommand{\comment}[1]{\colouredtext{red}{#1}} % #1 Message. 
+\newcommand{\ColouredText}[2]{\color{#1}#2\color{black} } % #1 Text colour, #2 Text to be coloured. 
+\renewcommand{\Comment}[1]{\ColouredText{red}{#1}} % #1 Message. 
 
 %%%
 
@@ -127,10 +127,10 @@
 \newcommand{\I}{\mathbb{I}}
 \newcommand{\C}{\mathbb{C}}
 
-\newcommand{\dotproduct}[2]{\langle\mathbf{#1},\mathbf{#2}\rangle} % #1 Left vector, #2 Right vector.
-\newcommand{\jacobian}[1]{\mathbf{J}_{#1}} % #1 The function used to create the Jacobian.
-\newcommand{\hessian}[1]{\mathbf{H}_{#1}} % #1 The function used to create the Hessian.
-\newcommand{\lagrangian}{\mathcal{L}}
+\newcommand{\DotProduct}[2]{\langle\mathbf{#1},\mathbf{#2}\rangle} % #1 Left vector, #2 Right vector.
+\newcommand{\Jacobian}[1]{\mathbf{J}_{#1}} % #1 The function used to create the Jacobian.
+\newcommand{\Hessian}[1]{\mathbf{H}_{#1}} % #1 The function used to create the Hessian.
+\newcommand{\Lagrangian}{\mathcal{L}}
 
 %%%
 
@@ -138,12 +138,12 @@
 
 %%% Custom Elements
 
-\newcommand{\newchapter}[1]{\chapter{#1}\label{chapter:#1}} % #1 Chapter name.
-\newcommand{\newsection}[1]{\section{#1}\label{section:#1}} % #1 Section name.
-\newcommand{\newsubsection}[1]{\subsection{#1}\label{subsection:#1}} % #1 Subsection name.
-\newcommand{\newsubsubsection}[1]{\subsubsection{#1}\label{subsubsection:#1}} % #1 Subsubsection name.
+\newcommand{\Chapter}[1]{\chapter{#1}\label{chapter:#1}} % #1 Chapter name.
+\newcommand{\Section}[1]{\section{#1}\label{section:#1}} % #1 Section name.
+\newcommand{\Subsection}[1]{\subsection{#1}\label{subsection:#1}} % #1 Subsection name.
+\newcommand{\Subsubsection}[1]{\subsubsection{#1}\label{subsubsection:#1}} % #1 Subsubsection name.
 
-\newcommand{\insertfigure}[4]{ % #1 Label, #2 Image source, #3 Image width, #4 Caption.
+\newcommand{\Figure}[4]{ % #1 Label, #2 Image source, #3 Image width, #4 Caption.
     \begin{figure}[H]
         \centering
         \includegraphics[width=#3\linewidth]{#2}
@@ -211,24 +211,22 @@
 \theoremstyle{academic}
 
 \newtheorem{definitioninner}{Definition}[subsection]
-\newenvironment{Definition}[1]{\begin{definitioninner}\label{example:#1}}{\end{definitioninner}}
+\newenvironment{Definition}[1]{\noindent\begin{definitioninner}\label{example:#1}}{\end{definitioninner}}
 
 \newtheorem{exampleinner}{Example}[subsection]
-\newenvironment{Example}[1]{\begin{exampleinner}\label{example:#1}}{\end{exampleinner}}
+\newenvironment{Example}[1]{\noindent\begin{exampleinner}\label{example:#1}}{\end{exampleinner}}
 
 \newtheorem{conjectureinner}{Conjecture}[subsection]
-\newenvironment{Conjecture}[1]{\begin{conjectureinner}\label{conjecture:#1}}{\end{conjectureinner}}
+\newenvironment{Conjecture}[1]{\noindent\begin{conjectureinner}\label{conjecture:#1}}{\end{conjectureinner}}
 
 \newtheorem{theoreminner}{Theorem}[subsection]
-\newenvironment{Theorem}[1]{\begin{theoreminner}\label{theorem:#1}}{\end{theoreminner}}
+\newenvironment{Theorem}[1]{\noindent\begin{theoreminner}\label{theorem:#1}}{\end{theoreminner}}
 
 \newtheorem{lemmainner}{Lemma}[subsection]
-\newenvironment{Lemma}[1]{\begin{lemmainner}\label{lemma:#1}}{\end{lemmainner}}
+\newenvironment{Lemma}[1]{\noindent\begin{lemmainner}\label{lemma:#1}}{\end{lemmainner}}
 
 \newtheorem{propositioninner}{Proposition}[subsection]
-\newenvironment{Proposition}[1]{\begin{propositioninner}\label{proposition:#1}}{\end{propositioninner}}
-
-\newcommand{\elemref}[1]{\cref{#1}}
+\newenvironment{Proposition}[1]{\noindent\begin{propositioninner}\label{proposition:#1}}{\end{propositioninner}}
 
 %%%
 
@@ -251,7 +249,7 @@
 \setlength{\bibitemsep}{0.8\baselineskip}
 \setlength{\bibhang}{0pt}
 
-\DeclareCiteCommand{\directcitation}{\usebibmacro{prenote}}
+\DeclareCiteCommand{\DirectCitation}{\usebibmacro{prenote}}
 {%
     \printtext[bibhyperref]{%
         \printnames{labelname}%
@@ -260,7 +258,7 @@
     }%
 }{\multicitedelim}{\usebibmacro{postnote}}
 
-\DeclareCiteCommand{\indirectcitation}{\usebibmacro{prenote}}
+\DeclareCiteCommand{\IndirectCitation}{\usebibmacro{prenote}}
 {%
     \printtext[bibhyperref]{%
         (\printnames{labelname}%
